@@ -1,8 +1,8 @@
 # Starlight Salvage
 
-[![make.fun](https://make.fun/badge/owner/fffffkot-alt)](https://make.fun/u/fffffkot-alt)
-[![make.fun](https://make.fun/badge/repo/fffffkot-alt/space-game-20261204)](https://github.com/fffffkot-alt/space-game-20261204)
-[![make.fun](https://make.fun/badge/competition/best-space-exploration-game-20261204-1200)](https://make.fun/competitions/best-space-exploration-game-20261204-1200)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/fffffkot-alt/space-game-20261204/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/fffffkot-alt/space-game-20261204/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 An original space exploration game, entered in make.fun's
 **best-space-exploration-game-20261204-1200** competition.
